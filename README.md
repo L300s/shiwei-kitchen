@@ -76,6 +76,16 @@ npm run preview
 
 打包后 `dist` 目录可以直接双击 `index.html` 打开（路由使用 hash 模式，无需服务器支持），方便答辩演示。
 
+## 部署到 GitHub Pages（可选）
+
+如果需要给老师一个在线地址：
+
+1. 本地执行 `npm run build`，把生成的 `dist` 目录内容推到 `gh-pages` 分支；
+2. 仓库 **Settings → Pages** 里把 Source 选为 `Deploy from a branch`，分支选 `gh-pages` / 根目录；
+3. 稍等一两分钟，访问 `https://<用户名>.github.io/shiwei-kitchen/`。
+
+因为 `vite.config.js` 里 `base: './'`，部署到子路径也不会出现资源 404。
+
 ## 说明
 
 - 菜品文案、价格、评分、销量、门店信息均为课程作业演示用的虚构数据，不涉及真实交易。
